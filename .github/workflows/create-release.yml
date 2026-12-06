@@ -45,7 +45,7 @@ jobs:
       -
         # Saved for 1 day so publish jobs can download without re-building.
         name: Save JARs as Workflow Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: release-jars
           path: libs/*.jar
