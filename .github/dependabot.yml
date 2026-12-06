@@ -1,4 +1,5 @@
 version: 2
+
 updates:
   - package-ecosystem: "gradle"
     directories:
@@ -14,6 +15,22 @@ updates:
     target-branch: "master"
     schedule:
       interval: "weekly"
+      day: "sunday"
+      time: "11:00"
+      timezone: "UTC"
+    commit-message:
+      prefix: fix
+      prefix-development: fix
+      include: scope
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    target-branch: "master"
+    schedule:
+      interval: "weekly"
+      day: "sunday"
+      time: "11:00"
+      timezone: "UTC"
     commit-message:
       prefix: fix
       prefix-development: fix
